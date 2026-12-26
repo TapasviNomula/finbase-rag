@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+rank-bm25
+fastembed
+faiss-cpu
+numpy
+google-genai
+python-dotenv
+pytest
