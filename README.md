@@ -3,7 +3,7 @@
 Answers questions from six FinBase policy PDFs, with citations. It says so when the
 documents do not contain the answer.
 
-**Live app:** _link will be added after deployment_
+**Live app:** https://finbase-rag-5ypwqecytvvcnqinjyfxxy.streamlit.app
 
 ## Architecture
 
